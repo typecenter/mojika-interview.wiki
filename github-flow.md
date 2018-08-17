@@ -1,9 +1,11 @@
 ## 作業のすすめ方
 
-何か新しい作業を始める場合、以下のような手順でfeatureブランチを作成し、そこで作業を行ってください。作業が完了したらmasterへむけてPull Requestをだし、レビューを受けてからmasterへマージするようにお願いします。
-わからない場合はissueかhipchatで相談してください。
+何か新しい作業を始める場合、以下のような手順でfeatureブランチを作成し、そこで作業を行ってください。  
+作業が完了したらmasterへむけてPull Requestをだし、レビューを受けてからmasterへマージするようにお願いします。  
+また、本プロジェクトの **slack** も用意していますので必要あればお知らせください。  
+わからない場合はissueあるいはslackにて相談してください。
 
-1. 作業開始にあたり、まずは **Issue** を立て、何を行うかを明記する
+1. 作業開始にあたり、まずは **[Issue](https://github.com/typecenter/mojika-interview/issues)** を立て、何を行うかを明記する
   - Issue 作成時にタイトル直後に表示される `#10` などの番号は、CommitやPull Requestの際に必要となります `{:id}` 
 2. master に直接コミットせず、あたらしく **new branch** をつくる
 3. ブランチの名前は `feature/{:id}-test-branch` とする
